@@ -1,0 +1,312 @@
+[
+    {
+        "bgc_id": "BGC0002395",
+        "source_organism": "Hordeum vulgare subsp. vulgare",
+        "description": "hordediene/hordetriene diterpenoid BGC",
+        "product_info": {
+            "accession": "BGC0002395",
+            "compounds": [
+                "hordediene",
+                "11-hydroxy-hordetriene",
+                "hordetriene"
+            ],
+            "biosynthesis_classes": [
+                "terpene"
+            ]
+        },
+        "matched_np_ids": [
+            "XP_044963914.1",
+            "XP_044963915.1",
+            "XP_044963916.1",
+            "XP_044963917.1",
+            "XP_044963918.1",
+            "XP_044964500.1",
+            "XP_044964509.1",
+            "XP_044969119.1",
+            "XP_044969120.1",
+            "XP_044969121.1",
+            "XP_044969122.1",
+            "XP_044969123.1",
+            "XP_044969124.1",
+            "XP_044969126.1"
+        ],
+        "reference_protein_map": [
+            {
+                "bgc_source_id": "XP_044969119.1",
+                "bgc_ncbi_id": "XP_044969119.1",
+                "description": "cytochrome P450 99A2-like",
+                "location": "420-2090",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044969119.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044964500.1",
+                "bgc_ncbi_id": "XP_044964500.1",
+                "description": "uncharacterized protein LOC123424873",
+                "location": "17524-18793",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044964500.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044969120.1",
+                "bgc_ncbi_id": "XP_044969120.1",
+                "description": "cytochrome P450 99A2-like",
+                "location": "52136-59054",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044969120.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044963915.1",
+                "bgc_ncbi_id": "XP_044963915.1",
+                "description": "cytochrome P450 99A2-like",
+                "location": "114780-116361",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044963915.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044963914.1",
+                "bgc_ncbi_id": "XP_044963914.1",
+                "description": "cytochrome P450 99A2-like",
+                "location": "128265-129852",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044963914.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044969121.1",
+                "bgc_ncbi_id": "XP_044969121.1",
+                "description": "ent-kaur-16-ene synthase, chloroplastic-like",
+                "location": "136922-141731",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044969121.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044963916.1",
+                "bgc_ncbi_id": "XP_044963916.1",
+                "description": "cytochrome P450 89A2-like",
+                "location": "237743-239789",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044963916.1",
+                    "XP_044969122.1",
+                    "XP_044969123.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044969122.1",
+                "bgc_ncbi_id": "XP_044969122.1",
+                "description": "cytochrome P450 89A2-like",
+                "location": "270785-272831",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044963916.1",
+                    "XP_044969122.1",
+                    "XP_044969123.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044969123.1",
+                "bgc_ncbi_id": "XP_044969123.1",
+                "description": "cytochrome P450 89A2-like",
+                "location": "305191-307237",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044963916.1",
+                    "XP_044969122.1",
+                    "XP_044969123.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044969124.1",
+                "bgc_ncbi_id": "XP_044969124.1",
+                "description": "cytochrome P450 99A2-like",
+                "location": "441315-442892",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044963918.1",
+                    "XP_044969124.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044969126.1",
+                "bgc_ncbi_id": "XP_044969126.1",
+                "description": "cytochrome P450 99A2-like",
+                "location": "498703-500281",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044969126.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044963918.1",
+                "bgc_ncbi_id": "XP_044963918.1",
+                "description": "cytochrome P450 99A2-like",
+                "location": "540077-541654",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044963918.1",
+                    "XP_044969124.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044964509.1",
+                "bgc_ncbi_id": "XP_044964509.1",
+                "description": "probable poly(ADP-ribose) glycohydrolase 2",
+                "location": "542311-544645",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044964509.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044963917.1",
+                "bgc_ncbi_id": "XP_044963917.1",
+                "description": "syn-copalyl diphosphate synthase-like",
+                "location": "594469-598778",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044963917.1"
+                ]
+            }
+        ]
+    },
+    {
+        "bgc_id": "BGC0002403",
+        "source_organism": "Hordeum vulgare subsp. vulgare",
+        "description": "Cer-cqu beta-diketone wax biosynthesis cluster",
+        "product_info": {
+            "accession": "BGC0002403",
+            "compounds": [
+                "beta-Diketones"
+            ],
+            "biosynthesis_classes": [
+                "PKS"
+            ]
+        },
+        "matched_np_ids": [
+            "XP_044964452.1",
+            "XP_044969045.1",
+            "XP_044969046.1",
+            "XP_044969047.1",
+            "XP_044969048.1"
+        ],
+        "reference_protein_map": [
+            {
+                "bgc_source_id": "Hv_66C06_HlyIII",
+                "bgc_ncbi_id": "AMQ48722.1",
+                "description": "haemolysin-III-like protein",
+                "location": "1-1014",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044964452.1"
+                ]
+            },
+            {
+                "bgc_source_id": "MLOC_13397",
+                "bgc_ncbi_id": "AMQ48723.1",
+                "description": "Eceriferum-q",
+                "location": "28359-29591",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044969045.1"
+                ]
+            },
+            {
+                "bgc_source_id": "AK373499",
+                "bgc_ncbi_id": "AMQ48724.1",
+                "description": "Eceriferum-u",
+                "location": "78825-81639",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044969046.1"
+                ]
+            },
+            {
+                "bgc_source_id": "MLOC_59804",
+                "bgc_ncbi_id": "AMQ48725.1",
+                "description": "Eceriferum-c",
+                "location": "128155-129425",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044969047.1",
+                    "XP_044969048.1"
+                ]
+            }
+        ]
+    },
+    {
+        "bgc_id": "BGC0002721",
+        "source_organism": "Hordeum vulgare subsp. vulgare",
+        "description": "epiheterodendrin/hydroxynitrile glucoside BGC",
+        "product_info": {
+            "accession": "BGC0002721",
+            "compounds": [
+                "alpha-hydroxynitrile glucoside",
+                "beta-hydroxynitrile glucoside",
+                "gamma-hydroxynitrile glucoside"
+            ],
+            "biosynthesis_classes": [
+                "saccharide"
+            ]
+        },
+        "matched_np_ids": [
+            "XP_044983846.1",
+            "XP_044984006.1",
+            "XP_044984106.1",
+            "XP_044984175.1"
+        ],
+        "reference_protein_map": [
+            {
+                "bgc_source_id": "XP_044983846.1",
+                "bgc_ncbi_id": "XP_044983846.1",
+                "description": "7-deoxyloganetin glucosyltransferase-like",
+                "location": "183-1816",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044983846.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044984006.1",
+                "bgc_ncbi_id": "XP_044984006.1",
+                "description": "4-hydroxyphenylacetaldehyde oxime monooxygenase-like",
+                "location": "186561-189036",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044984006.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044984106.1",
+                "bgc_ncbi_id": "XP_044984106.1",
+                "description": "indole-2-monooxygenase-like",
+                "location": "214068-215757",
+                "strand": "-",
+                "morexv3_protein_ids": [
+                    "XP_044984106.1"
+                ]
+            },
+            {
+                "bgc_source_id": "XP_044984175.1",
+                "bgc_ncbi_id": "XP_044984175.1",
+                "description": "tyrosine N-monooxygenase-like",
+                "location": "540800-542486",
+                "strand": "+",
+                "morexv3_protein_ids": [
+                    "XP_044984175.1"
+                ]
+            }
+        ]
+    }
+]

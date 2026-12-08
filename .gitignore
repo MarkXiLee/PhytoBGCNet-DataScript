@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Input data (not distributed)
+plantismashList/
+hmm/
+geneData/
+dataset_stage1*/
+dataset_stage2*/
+dataset_stage3*/
+
+# Sequence and archive files
+*.faa
+*.fasta
+*.fa
+*.gff
+*.gff3
+*.zip
+*.gz
+*.hmm
+*.tbl
+
+# Generated reports and logs
+*.html
+*.log
+nohup.out
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
